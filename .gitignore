@@ -1,0 +1,38 @@
+# Quartus Prime build artifacts & temporary files
+db/
+incremental_db/
+output_files/
+simulation/
+.qsys_edit/
+greybox_tmp/
+hc_output/
+*.sof
+*.pof
+*.rpt
+*.smsg
+*.summary
+*.jdi
+*.pin
+*.done
+*.qws
+*.qdf
+*.spf
+*.bak
+*.wlf
+*.vstf
+transcript
+vsim.wlf
+work/
+
+# Local Quartus scratch project directories
+bench_eval/
+Divider/
+matrix/
+wallace_multiplier.qpf
+wallace_multiplier.qsf
+quartus/board_in.*
+
+# Python & temporary text
+__pycache__/
+*.pyc
+model/paper.txt
