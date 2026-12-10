@@ -57,23 +57,6 @@ quartus/
   run_benchmarks.tcl        # Automated Quartus benchmark script
 ```
 
----
-
-## Simulation (ModelSim / Questa)
-
-```tcl
-# 4-stage Wallace Multiplier (override width with -GN=8/16/32/64/128)
-vlog -sv rtl/wallace_mult.sv tb/tb_wallace_mult.sv
-vsim -c -GN=32 tb_wallace_mult -do "run -all; quit -f"
-
-# Goldschmidt + Mitchell Divider (override with -GN=... -GEXT=...)
-vlog -sv rtl/goldschmidt_divider.sv tb/tb_goldschmidt_divider.sv
-vsim -c -GN=32 -GEXT=32 tb_goldschmidt_divider -do "run -all; quit -f"
-
-# Matrix Multiplier (override with -GM=3/5/7 -GN=8)
-vlog -sv rtl/wallace_mult.sv rtl/wallace_row_reduce.sv rtl/brent_kung_adder.sv rtl/matrix_mult.sv tb/tb_matrix_mult.sv
-vsim -c -GM=3 -GN=8 tb_matrix_mult -do "run -all; quit -f"
-```
 
 ---
 
